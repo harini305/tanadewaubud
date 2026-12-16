@@ -1,0 +1,6 @@
+docs
+audit
+scripts
+.env*
+.vercel
+.git
